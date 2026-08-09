@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.jupyter_config/
+.jupyter_data/
+.jupyter_runtime/
+.ipython/
+
+data/*.csv
+data/*.zip
+!data/README.md
+
+.DS_Store
+Thumbs.db
